@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Computing Services | Contact</title>
+</head>
+<body>
+
+    <header>
+        <h1>Contact Us</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <article>
+            <h2>Get in Touch</h2>
+            <p>We'd love to hear from you. Fill out the form below and we'll get back to you shortly.</p>
+        </article>
+
+        <section>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    
+                    <p>
+                        <label for="name">Name:</label><br>
+                        <input type="text" id="name" name="name" required>
+                    </p>
+                    
+                    <p>
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+                    
+                    <p>
+                        <label for="phone">Phone:</label><br>
+                        <input type="tel" id="phone" name="phone">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Service Inquiry</legend>
+                    
+                    <p>
+                        <label for="service">Interested in:</label><br>
+                        <select id="service" name="service">
+                            <option value="iaas">Infrastructure as a Service (IaaS)</option>
+                            <option value="paas">Platform as a Service (PaaS)</option>
+                            <option value="saas">Software as a Service (SaaS)</option>
+                            <option value="general">General Inquiry</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label>Preferred Contact Method:</label><br>
+                        <input type="radio" id="email_contact" name="contact_method" value="email" checked>
+                        <label for="email_contact">Email</label>
+                        <input type="radio" id="phone_contact" name="contact_method" value="phone">
+                        <label for="phone_contact">Phone</label>
+                    </p>
+
+                    <p>
+                        <label>Current Cloud Usage:</label><br>
+                        <input type="checkbox" id="aws" name="cloud_usage" value="aws">
+                        <label for="aws">Amazon Web Services (AWS)</label><br>
+                        <input type="checkbox" id="azure" name="cloud_usage" value="azure">
+                        <label for="azure">Microsoft Azure</label><br>
+                        <input type="checkbox" id="gcp" name="cloud_usage" value="gcp">
+                        <label for="gcp">Google Cloud Platform (GCP)</label><br>
+                        <input type="checkbox" id="none" name="cloud_usage" value="none">
+                        <label for="none">None</label>
+                    </p>
+                    
+                    <p>
+                        <label for="message">Your Message:</label><br>
+                        <textarea id="message" name="message" rows="5" cols="40"></textarea>
+                    </p>
+                </fieldset>
+                
+                <p>
+                    <label for="date">Preferred Callback Date:</label>
+                    <input type="date" id="date" name="callback_date">
+                </p>
+                
+                <p>
+                    <label for="time">Preferred Callback Time:</label>
+                    <input type="time" id="time" name="callback_time">
+                </p>
+                
+                <p>
+                    <label for="rating">Service Rating (1-10):</label>
+                    <input type="range" id="rating" name="service_rating" min="1" max="10" value="5">
+                </p>
+
+                <p>
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Cloud Computing Services Provider. All Rights Reserved.</p>
+        <p>
+            <a href="mailto:info@cloudprovider.com">Email Us</a> | 
+            <a href="tel:+1234567890">Call Us</a>
+        </p>
+    </footer>
+
+</body>
+</html>
